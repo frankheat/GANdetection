@@ -30,14 +30,14 @@ The training, validation and evaluation datasets are available from the followin
 
 ## Test
 
-1. [Download the model](https://drive.google.com/file/d/1o7ApG_QclqaDDFuP0Rp2YefTuxCeJHsc/view?usp=sharing)
+1. [Download the model](https://drive.google.com/file/d/1HnYnVQnFkCuaIfYaljp-HqeL9etZM5Jx/view?usp=drive_link)  
 2. Preprocess the dataset to be evaluated with [face-detect](https://github.com/francescovolpe/GANdetection/blob/main/Face_detect.ipynb)
 3. [Resize](https://github.com/francescovolpe/GANdetection/blob/main/Resize_images.ipynb) to 160x160 (bicubic) the dataset pre-processed with face detect
 4. Run the [Test.ipynb](https://github.com/francescovolpe/GANdetection/blob/main/Test.ipynb) notebook modifying the path of the dataset to be evaluated
 
 
 ## Libraries used
-I recommend the use of [Goole Colab](https://colab.research.google.com/)
+I recommend the use of [Google Colab](https://colab.research.google.com/)
 - tensorflow 2.4.1
 - keras 2.4.0
 - numpy 1.19.5
