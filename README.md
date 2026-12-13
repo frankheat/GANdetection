@@ -7,7 +7,7 @@ GANdetection is an application that can distinguish faces of real people from fa
 
 
 ## Experimentation
-The training, validation and evaluation datasets were pre-processed with [face detect](https://github.com/francescovolpe/GANdetection/blob/main/Face_detect.ipynb) and then [resized to 160x160](https://github.com/francescovolpe/GANdetection/blob/main/Resize_images.ipynb).
+The training, validation and evaluation datasets were pre-processed with [face detect](Face_detect.ipynb) and then [resized to 160x160](Resize_images.ipynb).
 Composition of the training and validation dataset.
 | Fake        | #F | Real           | #R |
 | ------------- |-------------|-------------|-------------|
@@ -16,7 +16,7 @@ Composition of the training and validation dataset.
 | StyleGAN  (CAHQ) 1.0    | 5.365 | 
 
 ## Dataset
-The training, validation and evaluation datasets are available from the following repository [repository](https://github.com/francescovolpe/Dataset-GANdetection)
+The training, validation and evaluation datasets are available from the following repository [repository](https://github.com/frankheat/Dataset-GANdetection)
 
 ## Model accuracy
 | Fake | StyleGAN (CAHQ) | Glow | ProGAN | StyleGAN 2 (FFHQ) | DiscoFaceGAN | FaceAPP DFFD |
@@ -30,10 +30,10 @@ The training, validation and evaluation datasets are available from the followin
 
 ## Test
 
-1. [Download the model](https://drive.google.com/file/d/1HnYnVQnFkCuaIfYaljp-HqeL9etZM5Jx/view?usp=drive_link)  
-2. Preprocess the dataset to be evaluated with [face-detect](https://github.com/francescovolpe/GANdetection/blob/main/Face_detect.ipynb)
-3. [Resize](https://github.com/francescovolpe/GANdetection/blob/main/Resize_images.ipynb) to 160x160 (bicubic) the dataset pre-processed with face detect
-4. Run the [Test.ipynb](https://github.com/francescovolpe/GANdetection/blob/main/Test.ipynb) notebook modifying the path of the dataset to be evaluated
+1. [Download the model](https://drive.google.com/file/d/1HnYnVQnFkCuaIfYaljp-HqeL9etZM5Jx/view?usp=drive_link) (`Modelli.zip`, it contains `save_at_10+1.h5`)  
+2. Preprocess the dataset to be evaluated with [face-detect](Face_detect.ipynb)
+3. [Resize](Resize_images.ipynb) to 160x160 (bicubic) the dataset pre-processed with face detect
+4. Run the [Test.ipynb](Test.ipynb) notebook modifying the path of the model and of the dataset to be evaluated
 
 
 ## Libraries used
